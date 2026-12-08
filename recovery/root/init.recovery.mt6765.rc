@@ -1,5 +1,6 @@
 on init
     symlink /lib/modules /vendor/lib/modules
+    symlink /dev/block/platform/soc/11230000.mmc /dev/block/platform/bootdevice
     mkdir /mnt/vendor/persist
     mount ext4 /dev/block/by-name/persist /mnt/vendor/persist rw
 
