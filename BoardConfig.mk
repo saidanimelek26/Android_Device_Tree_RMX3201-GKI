@@ -46,7 +46,7 @@ TARGET_BOARD_PLATFORM := mt6765
 TARGET_OTA_ASSERT_DEVICE := RMX3201
 
 # Kernel
-BOARD_KERNEL_CMDLINE := bootopt=64S3,32N2,64N2 buildvariant=eng earlycon=uart8250,mmio32,0x11002000 loglevel=8 ignore_loglevel androidboot.selinux=permissive enforcing=0
+BOARD_KERNEL_CMDLINE := bootopt=64S3,32N2,64N2 buildvariant=eng earlycon=uart8250,mmio32,0x11002000 loglevel=3 androidboot.selinux=permissive enforcing=0
 BOARD_KERNEL_IMAGE_NAME := kernel
 BOARD_BOOT_HEADER_VERSION := 2
 BOARD_KERNEL_BASE := 0x40078000
