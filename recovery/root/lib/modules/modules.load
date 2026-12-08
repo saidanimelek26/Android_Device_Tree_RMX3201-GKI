@@ -27,3 +27,4 @@ device_info.ko
 sim_detect.ko
 oppo_touchscreen.ko
 rmx3201_sensors.ko
+mcDrvModule.ko
