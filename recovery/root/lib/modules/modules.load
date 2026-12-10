@@ -6,6 +6,7 @@ mtk_wdt.ko
 cqhci.ko
 mtk-sd.ko
 spi-mt65xx.ko
+i2c-mt65xx.ko
 mt6577_auxadc.ko
 phy-mtk-tphy.ko
 phy-generic.ko
@@ -16,10 +17,6 @@ mtk-pmic-wrap.ko
 mt6397.ko
 mt6357-regulator.ko
 rtc-mt6397.ko
-mt6370.ko
-mt6370-regulator.ko
-mt6370-charger.ko
-mt6370-backlight.ko
 bq256xx_charger.ko
 rt9471.ko
 oplus_project.ko
@@ -27,4 +24,5 @@ device_info.ko
 sim_detect.ko
 oppo_touchscreen.ko
 rmx3201_sensors.ko
+rmx3201_backlight.ko
 mcDrvModule.ko

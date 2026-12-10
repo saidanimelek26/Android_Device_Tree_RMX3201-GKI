@@ -140,9 +140,15 @@ RECOVERY_SDCARD_ON_DATA := true
 TW_EXCLUDE_DEFAULT_USB_INIT := true
 TW_EXTRA_LANGUAGES := true
 TW_INCLUDE_NTFS_3G := true
+# TWRP brightness.
+# /sys/class/leds/lcd-backlight is provided by rmx3201_backlight.ko, which
+# pushes MIPI DCS 0x51 to the video-mode panel over DSI0 (0x14014000).
+# Its LED class device is 0..255, so the slider must use the same range;
+# with 2047 TWRP wrote values above 255 that the LED core clamped, which is
+# what made the slider feel like it had almost no range.
 TW_BRIGHTNESS_PATH := "/sys/class/leds/lcd-backlight/brightness"
-TW_MAX_BRIGHTNESS := 2047
-TW_DEFAULT_BRIGHTNESS := 1200
+TW_MAX_BRIGHTNESS := 255
+TW_DEFAULT_BRIGHTNESS := 255
 TW_NO_SCREEN_BLANK := true
 TW_SCREEN_BLANK_ON_BOOT := true
 TARGET_USES_MKE2FS := true
